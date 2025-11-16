@@ -122,14 +122,14 @@ graph TB
     SessionManager --> ResultStore
     
     %% Styling
-    classDef entryClass fill:#e3f2fd,stroke:#1976d2,stroke-width:3px
-    classDef coreClass fill:#f3e5f5,stroke:#7b1fa2,stroke-width:2px
-    classDef pluginClass fill:#fff3e0,stroke:#f57c00,stroke-width:2px
-    classDef networkClass fill:#e8f5e9,stroke:#388e3c,stroke-width:2px
-    classDef analysisClass fill:#fce4ec,stroke:#c2185b,stroke-width:2px
-    classDef errorClass fill:#ffebee,stroke:#d32f2f,stroke-width:2px
-    classDef reportClass fill:#e0f2f1,stroke:#00796b,stroke-width:2px
-    classDef storageClass fill:#f1f8e9,stroke:#689f38,stroke-width:2px
+    classDef entryClass fill:#e3f2fd,stroke:#1976d2,stroke-width:3px, color: #000
+    classDef coreClass fill:#f3e5f5,stroke:#7b1fa2,stroke-width:2px, color: #000
+    classDef pluginClass fill:#fff3e0,stroke:#f57c00,stroke-width:2px, color: #000
+    classDef networkClass fill:#e8f5e9,stroke:#388e3c,stroke-width:2px, color: #000
+    classDef analysisClass fill:#fce4ec,stroke:#c2185b,stroke-width:2px, color: #000
+    classDef errorClass fill:#ffebee,stroke:#d32f2f,stroke-width:2px, color: #000
+    classDef reportClass fill:#e0f2f1,stroke:#00796b,stroke-width:2px, color: #000
+    classDef storageClass fill:#f1f8e9,stroke:#689f38,stroke-width:2px, color: #000
     
     class CLI,PKG entryClass
     class Scanner,Config,Auth,Logger coreClass
@@ -264,14 +264,14 @@ graph TB
     SessionManager --> ResultStore
     
     %% Styling
-    classDef entryClass fill:#e3f2fd,stroke:#1565c0,stroke-width:3px
-    classDef coreClass fill:#f3e5f5,stroke:#6a1b9a,stroke-width:2px
-    classDef pluginClass fill:#fff3e0,stroke:#e65100,stroke-width:2px
-    classDef networkClass fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
-    classDef analysisClass fill:#fce4ec,stroke:#ad1457,stroke-width:2px
-    classDef errorClass fill:#ffebee,stroke:#c62828,stroke-width:2px
-    classDef reportClass fill:#e0f2f1,stroke:#00695c,stroke-width:2px
-    classDef storageClass fill:#f1f8e9,stroke:#558b2f,stroke-width:2px
+    classDef entryClass fill:#e3f2fd,stroke:#1565c0,stroke-width:3px, color: #000
+    classDef coreClass fill:#f3e5f5,stroke:#6a1b9a,stroke-width:2px, color: #000
+    classDef pluginClass fill:#fff3e0,stroke:#e65100,stroke-width:2px, color: #000
+    classDef networkClass fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px, color: #000
+    classDef analysisClass fill:#fce4ec,stroke:#ad1457,stroke-width:2px, color: #000
+    classDef errorClass fill:#ffebee,stroke:#c62828,stroke-width:2px, color: #000
+    classDef reportClass fill:#e0f2f1,stroke:#00695c,stroke-width:2px, color: #000
+    classDef storageClass fill:#f1f8e9,stroke:#558b2f,stroke-width:2px, color: #000
     
     class CLI,PKG entryClass
     class Scanner,Config,Auth,Logger coreClass
