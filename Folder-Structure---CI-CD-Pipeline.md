@@ -36,8 +36,8 @@ subgraph .envs
   end
 end
 
-subgraph s2npy["s2n/s2n"]
-    s2nscanner["pkg files..."]
+subgraph s2npy["@/s2n"]
+    s2nscanner["pkg files... <br/> /plugins/*, /report/*, http/*, ..."]
 end
 
 subgraph github["@/.github"]
@@ -47,7 +47,7 @@ subgraph github["@/.github"]
     pull-request-template.md
 end 
 
-subgraph s2ntest["s2n/test"]
+subgraph s2ntest["@/test"]
     conftest.py
     subgraph pytest.ini
         pytest_ini
@@ -90,7 +90,7 @@ subgraph deployed
   end
 end
 
-subgraph docs["/docs"]
+subgraph docs["@/docs"]
     interfaces.en.md
     interfaces.ko.md
 end
