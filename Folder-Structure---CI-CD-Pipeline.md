@@ -118,5 +118,6 @@ s2ntest --> deployed
 
 
 style branch-merge fill:#fc421b
+style deployed fill:#0022FF
 
 ```
